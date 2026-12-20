@@ -1,0 +1,23 @@
+{
+  "experiment": "E2",
+  "title": "Custom CNN + augmented balanced training set",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "epochs_run": 60,
+  "best_epoch": 59,
+  "best_val_loss": 0.40038563886026696,
+  "training_seconds": 4956.0034012,
+  "total_params": 1174758,
+  "trainable_params": 1174758,
+  "train_images": 2484,
+  "architecture": "custom_cnn",
+  "train_split": "train_augmented",
+  "normalisation": "unit",
+  "learning_rate": 0.001,
+  "max_epochs": 60,
+  "patience": 10,
+  "trainable_from_block": null,
+  "init_from": null,
+  "batch_size": 32,
+  "weight_decay": 0.0001
+}

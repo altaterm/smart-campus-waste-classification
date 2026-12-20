@@ -1,0 +1,23 @@
+{
+  "experiment": "E4",
+  "title": "MobileNetV2 fine-tuned (last blocks unfrozen)",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "epochs_run": 15,
+  "best_epoch": 8,
+  "best_val_loss": 0.27372408679776933,
+  "training_seconds": 215.26983429999927,
+  "total_params": 2231558,
+  "trainable_params": 1689030,
+  "train_images": 2484,
+  "architecture": "mobilenet_v2",
+  "train_split": "train_augmented",
+  "normalisation": "imagenet",
+  "learning_rate": 0.0001,
+  "max_epochs": 30,
+  "patience": 7,
+  "trainable_from_block": 14,
+  "init_from": "E3",
+  "batch_size": 32,
+  "weight_decay": 0.0001
+}

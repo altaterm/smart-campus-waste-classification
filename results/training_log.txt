@@ -1,0 +1,190 @@
+﻿E1: Custom CNN (baseline, original training set) | device=cuda | params=1,174,758 (trainable 1,174,758)
+  epoch  1  train_loss 1.3693 acc 0.463 | val_loss 1.5296 acc 0.478 macroF1 0.346 | lr 1.0e-03  *
+  epoch  2  train_loss 1.2319 acc 0.535 | val_loss 1.5541 acc 0.430 macroF1 0.339 | lr 1.0e-03
+  epoch  3  train_loss 1.2068 acc 0.557 | val_loss 2.4990 acc 0.320 macroF1 0.247 | lr 1.0e-03
+  epoch  4  train_loss 1.1235 acc 0.585 | val_loss 3.7525 acc 0.257 macroF1 0.162 | lr 1.0e-03
+  epoch  5  train_loss 1.1051 acc 0.580 | val_loss 1.3262 acc 0.504 macroF1 0.482 | lr 1.0e-03  *
+  epoch  6  train_loss 1.0405 acc 0.603 | val_loss 1.5657 acc 0.407 macroF1 0.322 | lr 1.0e-03
+  epoch  7  train_loss 0.9952 acc 0.629 | val_loss 1.4180 acc 0.499 macroF1 0.406 | lr 1.0e-03
+  epoch  8  train_loss 0.9865 acc 0.624 | val_loss 1.6151 acc 0.467 macroF1 0.396 | lr 1.0e-03
+  epoch  9  train_loss 0.9664 acc 0.648 | val_loss 1.1015 acc 0.551 macroF1 0.494 | lr 1.0e-03  *
+  epoch 10  train_loss 0.9026 acc 0.673 | val_loss 2.6438 acc 0.415 macroF1 0.330 | lr 1.0e-03
+  epoch 11  train_loss 0.8965 acc 0.679 | val_loss 1.9770 acc 0.420 macroF1 0.350 | lr 1.0e-03
+  epoch 12  train_loss 0.9120 acc 0.673 | val_loss 1.1193 acc 0.630 macroF1 0.518 | lr 1.0e-03
+  epoch 13  train_loss 0.8536 acc 0.679 | val_loss 1.3541 acc 0.517 macroF1 0.440 | lr 1.0e-03
+  epoch 14  train_loss 0.8076 acc 0.707 | val_loss 3.0866 acc 0.409 macroF1 0.299 | lr 5.0e-04
+  epoch 15  train_loss 0.7781 acc 0.711 | val_loss 0.8832 acc 0.659 macroF1 0.652 | lr 5.0e-04  *
+  epoch 16  train_loss 0.7726 acc 0.714 | val_loss 1.0290 acc 0.585 macroF1 0.515 | lr 5.0e-04
+  epoch 17  train_loss 0.7132 acc 0.741 | val_loss 0.7391 acc 0.693 macroF1 0.658 | lr 5.0e-04  *
+  epoch 18  train_loss 0.7050 acc 0.743 | val_loss 1.2155 acc 0.609 macroF1 0.604 | lr 5.0e-04
+  epoch 19  train_loss 0.6884 acc 0.756 | val_loss 1.0599 acc 0.619 macroF1 0.575 | lr 5.0e-04
+  epoch 20  train_loss 0.6761 acc 0.753 | val_loss 0.8878 acc 0.659 macroF1 0.646 | lr 5.0e-04
+  epoch 21  train_loss 0.6786 acc 0.751 | val_loss 0.8658 acc 0.743 macroF1 0.710 | lr 5.0e-04
+  epoch 22  train_loss 0.6334 acc 0.768 | val_loss 0.7364 acc 0.745 macroF1 0.699 | lr 2.5e-04  *
+  epoch 23  train_loss 0.5950 acc 0.778 | val_loss 0.8799 acc 0.680 macroF1 0.622 | lr 2.5e-04
+  epoch 24  train_loss 0.5791 acc 0.793 | val_loss 0.6616 acc 0.751 macroF1 0.719 | lr 2.5e-04  *
+  epoch 25  train_loss 0.5711 acc 0.793 | val_loss 0.6243 acc 0.774 macroF1 0.698 | lr 2.5e-04  *
+  epoch 26  train_loss 0.5831 acc 0.788 | val_loss 0.5857 acc 0.793 macroF1 0.758 | lr 2.5e-04  *
+  epoch 27  train_loss 0.5768 acc 0.791 | val_loss 0.6748 acc 0.761 macroF1 0.721 | lr 2.5e-04
+  epoch 28  train_loss 0.5540 acc 0.797 | val_loss 0.6427 acc 0.761 macroF1 0.716 | lr 2.5e-04
+  epoch 29  train_loss 0.5382 acc 0.808 | val_loss 1.1550 acc 0.625 macroF1 0.564 | lr 2.5e-04
+  epoch 30  train_loss 0.5114 acc 0.815 | val_loss 1.2017 acc 0.656 macroF1 0.604 | lr 2.5e-04
+  epoch 31  train_loss 0.5325 acc 0.807 | val_loss 0.5526 acc 0.803 macroF1 0.764 | lr 1.3e-04  *
+  epoch 32  train_loss 0.4841 acc 0.829 | val_loss 0.6067 acc 0.803 macroF1 0.771 | lr 1.3e-04
+  epoch 33  train_loss 0.4571 acc 0.839 | val_loss 0.5402 acc 0.824 macroF1 0.801 | lr 1.3e-04  *
+  epoch 34  train_loss 0.4512 acc 0.845 | val_loss 0.5541 acc 0.801 macroF1 0.775 | lr 1.3e-04
+  epoch 35  train_loss 0.4360 acc 0.846 | val_loss 0.5264 acc 0.808 macroF1 0.781 | lr 1.3e-04  *
+  epoch 36  train_loss 0.4428 acc 0.844 | val_loss 0.5222 acc 0.811 macroF1 0.786 | lr 1.3e-04  *
+  epoch 37  train_loss 0.4550 acc 0.838 | val_loss 0.5070 acc 0.819 macroF1 0.803 | lr 1.3e-04  *
+  epoch 38  train_loss 0.4285 acc 0.849 | val_loss 0.6744 acc 0.790 macroF1 0.761 | lr 1.3e-04
+  epoch 39  train_loss 0.4217 acc 0.857 | val_loss 0.4817 acc 0.811 macroF1 0.768 | lr 1.3e-04  *
+  epoch 40  train_loss 0.4290 acc 0.858 | val_loss 0.5173 acc 0.803 macroF1 0.767 | lr 1.3e-04
+  epoch 41  train_loss 0.4219 acc 0.861 | val_loss 0.5145 acc 0.816 macroF1 0.794 | lr 1.3e-04
+  epoch 42  train_loss 0.4203 acc 0.857 | val_loss 0.5190 acc 0.803 macroF1 0.773 | lr 1.3e-04
+  epoch 43  train_loss 0.4119 acc 0.855 | val_loss 0.4547 acc 0.827 macroF1 0.779 | lr 1.3e-04  *
+  epoch 44  train_loss 0.3835 acc 0.871 | val_loss 0.5640 acc 0.832 macroF1 0.801 | lr 1.3e-04
+  epoch 45  train_loss 0.4150 acc 0.854 | val_loss 0.4752 acc 0.832 macroF1 0.812 | lr 1.3e-04
+  epoch 46  train_loss 0.4000 acc 0.857 | val_loss 0.4869 acc 0.843 macroF1 0.811 | lr 1.3e-04
+  epoch 47  train_loss 0.3976 acc 0.864 | val_loss 0.4556 acc 0.837 macroF1 0.814 | lr 1.3e-04
+  epoch 48  train_loss 0.3797 acc 0.874 | val_loss 0.4484 acc 0.845 macroF1 0.813 | lr 6.3e-05  *
+  epoch 49  train_loss 0.3393 acc 0.889 | val_loss 0.4335 acc 0.850 macroF1 0.833 | lr 6.3e-05  *
+  epoch 50  train_loss 0.3595 acc 0.879 | val_loss 0.4431 acc 0.850 macroF1 0.826 | lr 6.3e-05
+  epoch 51  train_loss 0.3472 acc 0.888 | val_loss 0.4893 acc 0.822 macroF1 0.797 | lr 6.3e-05
+  epoch 52  train_loss 0.3491 acc 0.887 | val_loss 0.4507 acc 0.843 macroF1 0.813 | lr 6.3e-05
+  epoch 53  train_loss 0.3383 acc 0.891 | val_loss 0.4259 acc 0.856 macroF1 0.828 | lr 6.3e-05  *
+  epoch 54  train_loss 0.3272 acc 0.895 | val_loss 0.4366 acc 0.835 macroF1 0.800 | lr 6.3e-05
+  epoch 55  train_loss 0.3420 acc 0.882 | val_loss 0.4498 acc 0.829 macroF1 0.790 | lr 6.3e-05
+  epoch 56  train_loss 0.3355 acc 0.890 | val_loss 0.4401 acc 0.840 macroF1 0.812 | lr 6.3e-05
+  epoch 57  train_loss 0.3396 acc 0.883 | val_loss 0.4435 acc 0.853 macroF1 0.826 | lr 6.3e-05
+  epoch 58  train_loss 0.3038 acc 0.907 | val_loss 0.4169 acc 0.845 macroF1 0.814 | lr 3.1e-05  *
+  epoch 59  train_loss 0.3041 acc 0.909 | val_loss 0.3989 acc 0.861 macroF1 0.828 | lr 3.1e-05  *
+  epoch 60  train_loss 0.3089 acc 0.889 | val_loss 0.4257 acc 0.858 macroF1 0.837 | lr 3.1e-05
+  best epoch 59 (val_loss 0.3989); 58.2 min total
+E1: test acc 0.8530 | macro F1 0.8204 | CPU latency 38.3 ms
+E2: Custom CNN + augmented balanced training set | device=cuda | params=1,174,758 (trainable 1,174,758)
+  epoch  1  train_loss 1.4280 acc 0.431 | val_loss 1.3727 acc 0.457 macroF1 0.438 | lr 1.0e-03  *
+  epoch  2  train_loss 1.2743 acc 0.512 | val_loss 2.2036 acc 0.276 macroF1 0.140 | lr 1.0e-03
+  epoch  3  train_loss 1.2257 acc 0.522 | val_loss 1.3128 acc 0.499 macroF1 0.458 | lr 1.0e-03  *
+  epoch  4  train_loss 1.1929 acc 0.530 | val_loss 1.4677 acc 0.354 macroF1 0.350 | lr 1.0e-03
+  epoch  5  train_loss 1.1577 acc 0.550 | val_loss 3.0854 acc 0.339 macroF1 0.225 | lr 1.0e-03
+  epoch  6  train_loss 1.1424 acc 0.556 | val_loss 1.4983 acc 0.412 macroF1 0.425 | lr 1.0e-03
+  epoch  7  train_loss 1.0746 acc 0.595 | val_loss 1.0058 acc 0.617 macroF1 0.599 | lr 1.0e-03  *
+  epoch  8  train_loss 1.0782 acc 0.599 | val_loss 1.0975 acc 0.591 macroF1 0.560 | lr 1.0e-03
+  epoch  9  train_loss 1.0078 acc 0.623 | val_loss 1.7135 acc 0.323 macroF1 0.346 | lr 1.0e-03
+  epoch 10  train_loss 1.0016 acc 0.625 | val_loss 2.3411 acc 0.315 macroF1 0.239 | lr 1.0e-03
+  epoch 11  train_loss 0.9355 acc 0.652 | val_loss 1.0998 acc 0.577 macroF1 0.542 | lr 1.0e-03
+  epoch 12  train_loss 0.8914 acc 0.666 | val_loss 1.4110 acc 0.543 macroF1 0.486 | lr 5.0e-04
+  epoch 13  train_loss 0.8201 acc 0.700 | val_loss 0.8030 acc 0.748 macroF1 0.732 | lr 5.0e-04  *
+  epoch 14  train_loss 0.7807 acc 0.717 | val_loss 0.8490 acc 0.709 macroF1 0.677 | lr 5.0e-04
+  epoch 15  train_loss 0.7936 acc 0.703 | val_loss 0.7562 acc 0.761 macroF1 0.732 | lr 5.0e-04  *
+  epoch 16  train_loss 0.7942 acc 0.702 | val_loss 1.0270 acc 0.651 macroF1 0.616 | lr 5.0e-04
+  epoch 17  train_loss 0.7668 acc 0.719 | val_loss 0.7990 acc 0.732 macroF1 0.710 | lr 5.0e-04
+  epoch 18  train_loss 0.7195 acc 0.742 | val_loss 0.8657 acc 0.701 macroF1 0.667 | lr 5.0e-04
+  epoch 19  train_loss 0.7114 acc 0.742 | val_loss 1.0982 acc 0.609 macroF1 0.604 | lr 5.0e-04
+  epoch 20  train_loss 0.6516 acc 0.764 | val_loss 0.7332 acc 0.730 macroF1 0.704 | lr 2.5e-04  *
+  epoch 21  train_loss 0.6270 acc 0.775 | val_loss 0.7350 acc 0.745 macroF1 0.725 | lr 2.5e-04
+  epoch 22  train_loss 0.6233 acc 0.773 | val_loss 1.1565 acc 0.643 macroF1 0.608 | lr 2.5e-04
+  epoch 23  train_loss 0.6081 acc 0.787 | val_loss 0.7069 acc 0.727 macroF1 0.705 | lr 2.5e-04  *
+  epoch 24  train_loss 0.5705 acc 0.791 | val_loss 0.6522 acc 0.790 macroF1 0.775 | lr 2.5e-04  *
+  epoch 25  train_loss 0.5834 acc 0.789 | val_loss 0.6912 acc 0.764 macroF1 0.753 | lr 2.5e-04
+  epoch 26  train_loss 0.5699 acc 0.798 | val_loss 0.6390 acc 0.782 macroF1 0.776 | lr 2.5e-04  *
+  epoch 27  train_loss 0.5510 acc 0.811 | val_loss 0.6643 acc 0.777 macroF1 0.759 | lr 2.5e-04
+  epoch 28  train_loss 0.5196 acc 0.827 | val_loss 0.6713 acc 0.748 macroF1 0.741 | lr 2.5e-04
+  epoch 29  train_loss 0.5304 acc 0.811 | val_loss 0.6471 acc 0.785 macroF1 0.769 | lr 2.5e-04
+  epoch 30  train_loss 0.5425 acc 0.812 | val_loss 0.5922 acc 0.803 macroF1 0.781 | lr 2.5e-04  *
+  epoch 31  train_loss 0.4991 acc 0.827 | val_loss 0.6687 acc 0.780 macroF1 0.747 | lr 2.5e-04
+  epoch 32  train_loss 0.5158 acc 0.817 | val_loss 0.8376 acc 0.701 macroF1 0.681 | lr 2.5e-04
+  epoch 33  train_loss 0.5160 acc 0.816 | val_loss 0.7085 acc 0.748 macroF1 0.728 | lr 2.5e-04
+  epoch 34  train_loss 0.4771 acc 0.830 | val_loss 0.6096 acc 0.782 macroF1 0.759 | lr 2.5e-04
+  epoch 35  train_loss 0.4501 acc 0.851 | val_loss 0.5353 acc 0.824 macroF1 0.807 | lr 1.3e-04  *
+  epoch 36  train_loss 0.4342 acc 0.855 | val_loss 0.6041 acc 0.785 macroF1 0.762 | lr 1.3e-04
+  epoch 37  train_loss 0.4180 acc 0.862 | val_loss 0.5313 acc 0.806 macroF1 0.790 | lr 1.3e-04  *
+  epoch 38  train_loss 0.3987 acc 0.868 | val_loss 0.5523 acc 0.811 macroF1 0.811 | lr 1.3e-04
+  epoch 39  train_loss 0.3889 acc 0.864 | val_loss 0.5499 acc 0.811 macroF1 0.796 | lr 1.3e-04
+  epoch 40  train_loss 0.3697 acc 0.870 | val_loss 0.6183 acc 0.798 macroF1 0.779 | lr 1.3e-04
+  epoch 41  train_loss 0.3692 acc 0.877 | val_loss 0.5022 acc 0.822 macroF1 0.814 | lr 1.3e-04  *
+  epoch 42  train_loss 0.3654 acc 0.874 | val_loss 0.5095 acc 0.832 macroF1 0.816 | lr 1.3e-04
+  epoch 43  train_loss 0.3775 acc 0.875 | val_loss 0.5973 acc 0.790 macroF1 0.772 | lr 1.3e-04
+  epoch 44  train_loss 0.3614 acc 0.882 | val_loss 0.4890 acc 0.832 macroF1 0.821 | lr 1.3e-04  *
+  epoch 45  train_loss 0.3718 acc 0.872 | val_loss 0.5027 acc 0.848 macroF1 0.837 | lr 1.3e-04
+  epoch 46  train_loss 0.3585 acc 0.877 | val_loss 0.5464 acc 0.803 macroF1 0.793 | lr 1.3e-04
+  epoch 47  train_loss 0.3507 acc 0.881 | val_loss 0.4848 acc 0.829 macroF1 0.811 | lr 1.3e-04  *
+  epoch 48  train_loss 0.3372 acc 0.882 | val_loss 0.4769 acc 0.850 macroF1 0.838 | lr 1.3e-04  *
+  epoch 49  train_loss 0.3355 acc 0.888 | val_loss 0.6768 acc 0.774 macroF1 0.762 | lr 1.3e-04
+  epoch 50  train_loss 0.3358 acc 0.884 | val_loss 0.9367 acc 0.711 macroF1 0.694 | lr 1.3e-04
+  epoch 51  train_loss 0.3423 acc 0.882 | val_loss 0.4687 acc 0.827 macroF1 0.810 | lr 1.3e-04  *
+  epoch 52  train_loss 0.3220 acc 0.890 | val_loss 0.4859 acc 0.829 macroF1 0.817 | lr 1.3e-04
+  epoch 53  train_loss 0.3114 acc 0.891 | val_loss 0.4502 acc 0.850 macroF1 0.841 | lr 1.3e-04  *
+  epoch 54  train_loss 0.3052 acc 0.897 | val_loss 0.5216 acc 0.819 macroF1 0.804 | lr 1.3e-04
+  epoch 55  train_loss 0.3123 acc 0.895 | val_loss 0.5131 acc 0.827 macroF1 0.815 | lr 1.3e-04
+  epoch 56  train_loss 0.3174 acc 0.887 | val_loss 0.4641 acc 0.848 macroF1 0.841 | lr 1.3e-04
+  epoch 57  train_loss 0.3136 acc 0.890 | val_loss 0.4643 acc 0.856 macroF1 0.840 | lr 1.3e-04
+  epoch 58  train_loss 0.2712 acc 0.909 | val_loss 0.4426 acc 0.840 macroF1 0.823 | lr 6.3e-05  *
+  epoch 59  train_loss 0.2575 acc 0.913 | val_loss 0.4004 acc 0.866 macroF1 0.863 | lr 6.3e-05  *
+  epoch 60  train_loss 0.2676 acc 0.911 | val_loss 0.4456 acc 0.850 macroF1 0.838 | lr 6.3e-05
+  best epoch 59 (val_loss 0.4004); 82.6 min total
+E2: test acc 0.8556 | macro F1 0.8292 | CPU latency 55.6 ms
+E3: MobileNetV2 feature extraction (frozen backbone) | device=cuda | params=2,231,558 (trainable 7,686)
+  epoch  1  train_loss 1.1461 acc 0.657 | val_loss 0.7468 acc 0.787 macroF1 0.758 | lr 1.0e-03  *
+  epoch  2  train_loss 0.6681 acc 0.803 | val_loss 0.5685 acc 0.827 macroF1 0.795 | lr 1.0e-03  *
+  epoch  3  train_loss 0.5320 acc 0.843 | val_loss 0.5068 acc 0.832 macroF1 0.797 | lr 1.0e-03  *
+  epoch  4  train_loss 0.4570 acc 0.864 | val_loss 0.4668 acc 0.848 macroF1 0.819 | lr 1.0e-03  *
+  epoch  5  train_loss 0.4043 acc 0.873 | val_loss 0.4491 acc 0.850 macroF1 0.817 | lr 1.0e-03  *
+  epoch  6  train_loss 0.3690 acc 0.897 | val_loss 0.4284 acc 0.848 macroF1 0.819 | lr 1.0e-03  *
+  epoch  7  train_loss 0.3288 acc 0.909 | val_loss 0.4036 acc 0.856 macroF1 0.828 | lr 1.0e-03  *
+  epoch  8  train_loss 0.3097 acc 0.914 | val_loss 0.3943 acc 0.866 macroF1 0.845 | lr 1.0e-03  *
+  epoch  9  train_loss 0.2919 acc 0.916 | val_loss 0.3820 acc 0.864 macroF1 0.841 | lr 1.0e-03  *
+  epoch 10  train_loss 0.2713 acc 0.926 | val_loss 0.3830 acc 0.871 macroF1 0.846 | lr 1.0e-03
+  epoch 11  train_loss 0.2535 acc 0.936 | val_loss 0.3701 acc 0.877 macroF1 0.855 | lr 1.0e-03  *
+  epoch 12  train_loss 0.2442 acc 0.936 | val_loss 0.3621 acc 0.879 macroF1 0.859 | lr 1.0e-03  *
+  epoch 13  train_loss 0.2206 acc 0.945 | val_loss 0.3556 acc 0.877 macroF1 0.857 | lr 1.0e-03  *
+  epoch 14  train_loss 0.2212 acc 0.944 | val_loss 0.3479 acc 0.877 macroF1 0.854 | lr 1.0e-03  *
+  epoch 15  train_loss 0.2031 acc 0.952 | val_loss 0.3521 acc 0.882 macroF1 0.859 | lr 1.0e-03
+  epoch 16  train_loss 0.1950 acc 0.951 | val_loss 0.3424 acc 0.882 macroF1 0.862 | lr 1.0e-03  *
+  epoch 17  train_loss 0.1864 acc 0.957 | val_loss 0.3415 acc 0.887 macroF1 0.868 | lr 1.0e-03  *
+  epoch 18  train_loss 0.1774 acc 0.959 | val_loss 0.3451 acc 0.892 macroF1 0.869 | lr 1.0e-03
+  epoch 19  train_loss 0.1712 acc 0.960 | val_loss 0.3424 acc 0.877 macroF1 0.855 | lr 1.0e-03
+  epoch 20  train_loss 0.1689 acc 0.957 | val_loss 0.3362 acc 0.895 macroF1 0.874 | lr 1.0e-03  *
+  epoch 21  train_loss 0.1569 acc 0.968 | val_loss 0.3339 acc 0.892 macroF1 0.873 | lr 1.0e-03  *
+  epoch 22  train_loss 0.1512 acc 0.968 | val_loss 0.3330 acc 0.895 macroF1 0.875 | lr 1.0e-03  *
+  epoch 23  train_loss 0.1481 acc 0.966 | val_loss 0.3368 acc 0.877 macroF1 0.854 | lr 1.0e-03
+  epoch 24  train_loss 0.1448 acc 0.967 | val_loss 0.3244 acc 0.895 macroF1 0.877 | lr 1.0e-03  *
+  epoch 25  train_loss 0.1420 acc 0.966 | val_loss 0.3278 acc 0.895 macroF1 0.877 | lr 1.0e-03
+  epoch 26  train_loss 0.1337 acc 0.974 | val_loss 0.3254 acc 0.900 macroF1 0.882 | lr 1.0e-03
+  epoch 27  train_loss 0.1364 acc 0.965 | val_loss 0.3308 acc 0.898 macroF1 0.878 | lr 1.0e-03
+  epoch 28  train_loss 0.1358 acc 0.968 | val_loss 0.3233 acc 0.887 macroF1 0.868 | lr 1.0e-03  *
+  epoch 29  train_loss 0.1217 acc 0.976 | val_loss 0.3247 acc 0.898 macroF1 0.878 | lr 1.0e-03
+  epoch 30  train_loss 0.1181 acc 0.976 | val_loss 0.3256 acc 0.898 macroF1 0.879 | lr 1.0e-03
+  best epoch 28 (val_loss 0.3233); 5.5 min total
+E3: test acc 0.9081 | macro F1 0.8915 | CPU latency 24.7 ms
+E4: MobileNetV2 fine-tuned (last blocks unfrozen) | device=cuda | params=2,231,558 (trainable 1,689,030)
+  epoch  1  train_loss 0.3645 acc 0.879 | val_loss 0.3432 acc 0.892 macroF1 0.878 | lr 1.0e-04  *
+  epoch  2  train_loss 0.1199 acc 0.961 | val_loss 0.3180 acc 0.898 macroF1 0.883 | lr 1.0e-04  *
+  epoch  3  train_loss 0.0717 acc 0.984 | val_loss 0.3058 acc 0.903 macroF1 0.894 | lr 1.0e-04  *
+  epoch  4  train_loss 0.0433 acc 0.992 | val_loss 0.3109 acc 0.900 macroF1 0.893 | lr 1.0e-04
+  epoch  5  train_loss 0.0338 acc 0.993 | val_loss 0.3269 acc 0.903 macroF1 0.899 | lr 1.0e-04
+  epoch  6  train_loss 0.0305 acc 0.994 | val_loss 0.2959 acc 0.900 macroF1 0.893 | lr 1.0e-04  *
+  epoch  7  train_loss 0.0208 acc 0.996 | val_loss 0.3015 acc 0.895 macroF1 0.884 | lr 1.0e-04
+  epoch  8  train_loss 0.0183 acc 0.997 | val_loss 0.2737 acc 0.906 macroF1 0.900 | lr 1.0e-04  *
+  epoch  9  train_loss 0.0142 acc 0.997 | val_loss 0.3138 acc 0.898 macroF1 0.885 | lr 1.0e-04
+  epoch 10  train_loss 0.0112 acc 0.999 | val_loss 0.2954 acc 0.900 macroF1 0.891 | lr 1.0e-04
+  epoch 11  train_loss 0.0127 acc 0.997 | val_loss 0.3102 acc 0.903 macroF1 0.890 | lr 1.0e-04
+  epoch 12  train_loss 0.0083 acc 0.999 | val_loss 0.2966 acc 0.908 macroF1 0.897 | lr 1.0e-04
+  epoch 13  train_loss 0.0084 acc 0.998 | val_loss 0.2878 acc 0.919 macroF1 0.908 | lr 5.0e-05
+  epoch 14  train_loss 0.0054 acc 0.998 | val_loss 0.3172 acc 0.903 macroF1 0.892 | lr 5.0e-05
+  epoch 15  train_loss 0.0063 acc 0.998 | val_loss 0.2985 acc 0.911 macroF1 0.901 | lr 5.0e-05
+  early stop: no val-loss improvement for 7 epochs
+  best epoch 8 (val_loss 0.2737); 3.6 min total
+E4: test acc 0.9318 | macro F1 0.9187 | CPU latency 28.2 ms
+experiment                                            title  train_images  total_params  trainable_params  epochs_run  best_epoch  training_minutes  accuracy  macro_precision  macro_recall  macro_f1  weighted_f1  val_accuracy  latency_ms_cpu  latency_ms_gpu  checkpoint_mb
+        E1     Custom CNN (baseline, original training set)          1765       1174758           1174758          60          59           58.1560    0.8530           0.8428        0.8084    0.8204       0.8509        0.8609         38.2703          5.9025         4.7239
+        E2     Custom CNN + augmented balanced training set          2484       1174758           1174758          60          59           82.6001    0.8556           0.8388        0.8246    0.8292       0.8553        0.8661         55.6055          5.9045         4.7239
+        E3 MobileNetV2 feature extraction (frozen backbone)          2484       2231558              7686          30          28            5.5214    0.9081           0.8992        0.8863    0.8915       0.9077        0.8871         24.6635          8.4054         9.1706
+        E4    MobileNetV2 fine-tuned (last blocks unfrozen)          2484       2231558           1689030          15           8            3.5878    0.9318           0.9340        0.9073    0.9187       0.9310        0.9055         28.1988         13.2959         9.1706
+              E1     E2     E3     E4
+cardboard  0.967  0.957  0.967  0.992
+glass      0.836  0.792  0.906  0.928
+metal      0.828  0.779  0.848  0.909
+paper      0.886  0.916  0.961  0.973
+plastic    0.817  0.881  0.878  0.877
+trash      0.588  0.650  0.789  0.833

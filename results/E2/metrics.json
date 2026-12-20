@@ -1,0 +1,18 @@
+{
+  "experiment": "E2",
+  "title": "Custom CNN + augmented balanced training set",
+  "test_images": 381,
+  "test_loss": 0.43575478851638755,
+  "accuracy": 0.8556430446194225,
+  "macro_precision": 0.8387908496732027,
+  "macro_recall": 0.8245650952561482,
+  "macro_f1": 0.8292312007006051,
+  "weighted_precision": 0.860210488394833,
+  "weighted_recall": 0.8556430446194225,
+  "weighted_f1": 0.8552573266437759,
+  "val_accuracy": 0.8661417322834646,
+  "latency_ms_cpu": 45.300299999325944,
+  "latency_ms_gpu": 5.740200000218465,
+  "checkpoint_mb": 4.723853,
+  "latency_note": "median of 5 interleaved rounds x 100 runs, batch 1, src.benchmark"
+}

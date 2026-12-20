@@ -1,0 +1,18 @@
+{
+  "experiment": "E1",
+  "title": "Custom CNN (baseline, original training set)",
+  "test_images": 381,
+  "test_loss": 0.41137132619622496,
+  "accuracy": 0.8530183727034121,
+  "macro_precision": 0.8427716203634444,
+  "macro_recall": 0.8084408132624268,
+  "macro_f1": 0.8203732831636154,
+  "weighted_precision": 0.8554053975292287,
+  "weighted_recall": 0.8530183727034121,
+  "weighted_f1": 0.8508834034240519,
+  "val_accuracy": 0.8608923884514436,
+  "latency_ms_cpu": 40.84254999997938,
+  "latency_ms_gpu": 5.773300000328163,
+  "checkpoint_mb": 4.723853,
+  "latency_note": "median of 5 interleaved rounds x 100 runs, batch 1, src.benchmark"
+}

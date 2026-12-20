@@ -1,0 +1,18 @@
+{
+  "experiment": "E3",
+  "title": "MobileNetV2 feature extraction (frozen backbone)",
+  "test_images": 381,
+  "test_loss": 0.3108480032973402,
+  "accuracy": 0.9081364829396326,
+  "macro_precision": 0.8991805432483398,
+  "macro_recall": 0.8863235811385662,
+  "macro_f1": 0.8914707561355218,
+  "weighted_precision": 0.9096873118626757,
+  "weighted_recall": 0.9081364829396326,
+  "weighted_f1": 0.9077373966282986,
+  "val_accuracy": 0.8871391076115486,
+  "latency_ms_cpu": 20.29965000019729,
+  "latency_ms_gpu": 7.802799999808485,
+  "checkpoint_mb": 9.170635,
+  "latency_note": "median of 5 interleaved rounds x 100 runs, batch 1, src.benchmark"
+}

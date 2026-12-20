@@ -1,0 +1,23 @@
+{
+  "experiment": "E3",
+  "title": "MobileNetV2 feature extraction (frozen backbone)",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "epochs_run": 30,
+  "best_epoch": 28,
+  "best_val_loss": 0.3232693781690022,
+  "training_seconds": 331.2843119999998,
+  "total_params": 2231558,
+  "trainable_params": 7686,
+  "train_images": 2484,
+  "architecture": "mobilenet_v2",
+  "train_split": "train_augmented",
+  "normalisation": "imagenet",
+  "learning_rate": 0.001,
+  "max_epochs": 30,
+  "patience": 7,
+  "trainable_from_block": null,
+  "init_from": null,
+  "batch_size": 32,
+  "weight_decay": 0.0001
+}
