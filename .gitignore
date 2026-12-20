@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+
+# Dataset (~115 MB of images): get it from the group's shared zip, see README
+data/
+
+# Trained weights are large build outputs; regenerate with run_all.ps1
+models/
+*.pt
