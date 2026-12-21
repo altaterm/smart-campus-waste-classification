@@ -70,6 +70,25 @@ they stopped at the epoch budget rather than by early stopping; their scores are
   `predictions.csv` (per-image probabilities), `misclassified.png`.
 - `results/summary.csv|md`, `results/per_class_f1.csv`, `results/comparison_*.png` — cross-experiment comparison.
 
+## Prototype app
+
+A Gradio app that takes a photo of one waste item, runs the trained E4 model on it, and shows the material, the
+matching recycling bin, the confidence for all six classes and a Grad-CAM heatmap of the areas that mattered.
+
+```powershell
+.\.venv\Scripts\python.exe -m prototype.app      # then open http://127.0.0.1:7860
+```
+
+It needs `models/E4_best.pt`, which is not committed: ask Member 3 for the file or train it with `run_all.ps1`.
+Photos are processed on the computer running the app and its temporary copies are deleted within about two hours
+while the app is running.
+
+- Below 80% confidence the app says it is not sure. That level was chosen on the validation set, where the model
+  answers 90% of photos and is right on 96.5% of them (test set: 89% and 96.2%).
+- `python -m prototype.check_accuracy --split test` feeds the original 512x384 photos through the app's own code and
+  confirms it reproduces the reported test accuracy (93.18%).
+- Bin colours follow the common Malaysian scheme: blue for paper, brown for glass, orange for plastic and metal.
+
 ## Code layout
 
 | File | Purpose |
@@ -81,6 +100,7 @@ they stopped at the epoch budget rather than by early stopping; their scores are
 | `src/train.py` | Training loop with mixed precision, LR scheduling, early stopping |
 | `src/evaluate.py` | Test metrics, confusion matrices, latency, error images |
 | `src/compare.py` | Summary table and comparison plots |
+| `prototype/` | Gradio app: `app.py` (layout), `classifier.py` (model and heatmap), `views.py` (result panels), `bins.py` (bin rules) |
 
 ## Credits
 
