@@ -10,3 +10,6 @@ data/
 # Trained weights are large build outputs; regenerate with run_all.ps1
 models/
 *.pt
+
+# Zip archives exchanged between group members
+*.zip

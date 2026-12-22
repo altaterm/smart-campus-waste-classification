@@ -87,7 +87,29 @@ while the app is running.
   answers 90% of photos and is right on 96.5% of them (test set: 89% and 96.2%).
 - `python -m prototype.check_accuracy --split test` feeds the original 512x384 photos through the app's own code and
   confirms it reproduces the reported test accuracy (93.18%).
+- The sample photos are one random test photo per class (`load_split("test").groupby("label").sample(1, random_state=42)`),
+  plus `glass322`, a known mistake kept to demonstrate the "not sure" screen.
 - Bin colours follow the common Malaysian scheme: blue for paper, brown for glass, orange for plastic and metal.
+
+## Evaluation and error analysis (Member 4)
+
+Further analysis of the four trained models for report Sections 8 and 9. Nothing is retrained and the test set is
+never used for a training decision. Outputs are in `evaluation/outputs/`.
+
+| Script | What it adds |
+|--------|--------------|
+| `evaluation/stats_analysis.py` | Bootstrap confidence intervals, McNemar tests between models, calibration (ECE), common confusions, train/validation gap. Uses only the saved predictions |
+| `evaluation/robustness.py` | Accuracy of E1-E4 on test images made darker, brighter, blurred, noisy, compressed or colour-cast, and whether CLAHE or white balance recovers it |
+| `evaluation/leakage_and_gradcam.py` | Near-duplicate check between test and training images, and Grad-CAM of E4's most confident errors |
+| `evaluation/replot.py` | Redraws the robustness and reliability figures from the saved CSV files |
+
+```powershell
+.\.venv\Scripts\python.exe -m evaluation.stats_analysis   # about 1.5 min
+.\.venv\Scripts\python.exe -m evaluation.robustness       # needs data/ and all four models
+.\.venv\Scripts\python.exe -m evaluation.leakage_and_gradcam
+```
+
+Screenshots of the prototype for report Appendix E are in `docs/prototype_screenshots/`.
 
 ## Code layout
 
