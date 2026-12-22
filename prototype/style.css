@@ -29,6 +29,7 @@
 .gradio-container .bin p, .gradio-container .bin li { font-size: 1.08rem; line-height: 1.45; margin: 0; max-width: 46ch; color: inherit; }
 .gradio-container .bin .material { font-size: 1.25rem; font-weight: 700; margin-bottom: 12px; }
 .gradio-container .bin ul { margin: 6px 0 14px; padding-left: 1.2em; list-style: disc; }
+.gradio-container .bin .closest { margin-top: 12px; }
 /* Gradio sets its own colour on text inside HTML blocks, so the panel colour has to be restated. */
 .gradio-container .bin :is(h2, p, li, b) { color: #fff; }
 .gradio-container :is(.bin-empty, .bin-unsure) :is(h2, p, li, b) { color: var(--ink); }

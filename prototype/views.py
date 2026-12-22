@@ -15,7 +15,7 @@ SURE_THRESHOLD = 0.80
 HEADER = """
 <header class="intro">
   <h1>Which bin does it go in?</h1>
-  <p>Take a photo of one piece of waste. A model trained on 1,765 waste photos names the material
+  <p>Take a photo of one item made of cardboard, glass, metal, paper or plastic. A model trained on 1,765 waste photos names the material
      and points you to the right campus recycling bin.</p>
 </header>"""
 
@@ -53,9 +53,12 @@ def unsure_verdict(prediction: Prediction) -> str:
     return f"""
 <section class="bin bin-unsure">
   <div class="slot"></div>
-  <h2>Not sure. Check it yourself</h2>
+  <h2>Not sure about this one</h2>
+  <p>This app only knows cardboard, glass, metal, paper, plastic and general waste. Electronics, batteries and
+     bulbs need an e-waste collection point, not these bins.</p>
+  <p class="closest">If it is one of those materials, the closest matches are:</p>
   <ul>{options}</ul>
-  <p>Try again with the whole item in view, on a plain background, in good light.</p>
+  <p>A photo of the whole item on a plain background, in good light, may settle it.</p>
 </section>"""
 
 
@@ -120,7 +123,7 @@ CONFUSION_CAPTION = """
 LIMITS = """
 <section class="about"><h3>What it can't do</h3>
 <ul>
-  <li>It only knows six materials. Show it anything else, such as a person or a laptop, and it still picks one of them.</li>
+  <li>It only knows six materials. Show it anything else, such as a laptop, and it may say it is not sure or wrongly pick one of them.</li>
   <li>It learned from single items on plain backgrounds. We haven't measured it on real campus photos.</li>
   <li>Non-recyclable items are its weakest material: it missed 5 of the 20 in the test.</li>
   <li>Clear plastic, glass and shiny metal are the easiest to mix up.</li>

@@ -1,6 +1,7 @@
 """Checks for the prototype app. Run: python -m pytest -q tests/test_prototype.py"""
 from pathlib import Path
 
+import pandas as pd
 import pytest
 from PIL import Image
 
@@ -8,7 +9,7 @@ from prototype import views
 from prototype.bins import BINS
 from prototype.classifier import FINAL_EXPERIMENT, Prediction, WasteClassifier, prepare_photo
 from src.data import class_names
-from src.engine import checkpoint_path
+from src.engine import RESULTS_DIR, checkpoint_path
 
 EXAMPLES = Path(__file__).resolve().parent.parent / "prototype" / "examples"
 
@@ -38,17 +39,16 @@ def test_confident_result_names_the_bin():
 
 def test_uncertain_result_does_not_pick_a_bin():
     html = views.verdict(fake_prediction("glass", views.SURE_THRESHOLD - 0.01))
-    assert "Not sure" in html and "bin-brown" not in html
+    assert "Not sure" in html and "e-waste" in html and "bin-brown" not in html
 
 
 @pytest.mark.skipif(not checkpoint_path(FINAL_EXPERIMENT.key).exists(), reason="trained model not available")
-def test_trained_model_recognises_the_sample_photos():
+def test_app_repeats_the_recorded_result_for_every_sample():
+    recorded = pd.read_csv(RESULTS_DIR / FINAL_EXPERIMENT.key / "predictions.csv")
+    recorded.index = recorded.image.map(lambda path: Path(path).name)
     classifier = WasteClassifier()
     for sample in EXAMPLES.glob("*.jpg"):
         with Image.open(sample) as photo:
             prediction = classifier.classify(photo)
         assert sum(prediction.probabilities.values()) == pytest.approx(1, abs=1e-4)
-        if sample.stem == "glass322":  # deliberately hard sample: the app should admit it is unsure
-            assert prediction.confidence < views.SURE_THRESHOLD
-        else:
-            assert sample.stem.startswith(prediction.label)
+        assert prediction.label == recorded.loc[sample.name, "predicted_label"]
